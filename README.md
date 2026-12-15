@@ -1,8 +1,6 @@
 
 # Hi, I'm Poorvi Reddy
 
-![Profile Banner](image.jpg)
-
 ### MS Computer Science @ University of Cincinnati | AI/ML Engineering & Research
 
 I am a Computer Science graduate student at the University of Cincinnati, with interests in Artificial Intelligence, Machine Learning, Computer Vision, and Intelligent Systems.
@@ -94,7 +92,7 @@ Master of Science in Computer Science
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/poorvi-reddy-b6b092296)
+[![LinkedIn]([LinkedIn](https://www.linkedin.com/in/poorvimaramganti))
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:poorvireddymaramganti@gmail.com)
 
