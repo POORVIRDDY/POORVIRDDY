@@ -92,7 +92,7 @@ Master of Science in Computer Science
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://www.linkedin.com/in/poorvimaramganti)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/poorvimaramganti)
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:poorvireddymaramganti@gmail.com)
 
